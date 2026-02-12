@@ -308,9 +308,87 @@ The system shall display past appointments separately from upcoming appointments
 
 ## 2.2 Usability Requirements
 
+The following usability requirements define measurable effectiveness, efficiency, and satisfaction criteria for the Medical Appointment Management Platform in its intended context of use.
+
+### UR01 – Appointment Booking Efficiency
+The system shall allow a patient to complete the appointment booking process in no more than 3 minutes under normal network conditions (minimum 1 Mbps connection).
+
+### UR02 – Navigation Efficiency
+The system shall allow users to access the appointment scheduling function within a maximum of three interactions from the main dashboard after login.
+
+### UR03 – Action Feedback
+The system shall display a visible confirmation message within 2 seconds after a successful user action, including appointment booking, cancellation, or profile update.
+
+### UR04 – Error Prevention Confirmation
+The system shall require explicit user confirmation before cancelling or rescheduling an appointment.
+
+### UR05 – Accessibility via Keyboard
+The system shall ensure that all interactive elements can be accessed and operated using keyboard-only navigation.
+
+### UR06 – Readability and Visual Clarity
+The system shall display text using a minimum equivalent size of 12px and maintain sufficient contrast between text and background to ensure readability.
+
+---
+
 ## 2.3 Logical Database Requirements
 
-## 2.4 Constraints
+The following requirements define the logical structure, usage, integrity, and retention constraints of the data managed by the Medical Appointment Management Platform.
+
+### DBR01 – User Data Storage
+The system shall store user information including unique user identifier, full name, email address, role, contact information, and account status.
+
+### DBR02 – Appointment Data Storage
+The system shall store appointment records including unique appointment identifier, patient identifier, doctor identifier, date, time, status, and creation timestamp.
+
+### DBR03 – Data Relationships
+The system shall maintain a one-to-many relationship between doctors and appointments and between patients and appointments.
+
+### DBR04 – Data Integrity Constraints
+The system shall enforce referential integrity between users and appointments to prevent orphan records.
+
+### DBR05 – Availability Data Management
+The system shall store doctor availability schedules including working days, start time, end time, and slot duration.
+
+### DBR06 – Audit Log Storage
+The system shall store audit logs including user identifier, action performed, affected entity, timestamp, and action result.
+
+### DBR07 – Data Retention Policy
+The system shall retain appointment and audit records for a minimum period of 7 years unless otherwise required by applicable regulations.
+
+### DBR08 – Access Control to Data
+The system shall restrict access to stored data according to user role permissions.
+
+---
+
+## 2.4 Constraints 
+
+The following constraints define limitations imposed on the design and development of the Medical Appointment Management Platform within the scope of an academic project.
+
+### C01 – Web-Based Platform
+The system shall be implemented as a web-based application accessible through modern web browsers.
+
+### C02 – Secure Authentication
+The system shall require user authentication before accessing protected system functions.
+
+### C03 – Data Protection
+The system shall ensure that user passwords are stored in encrypted or hashed form.
+
+### C04 – Limited Project Scope
+The system shall support only three user roles: patient, doctor, and administrator.
+
+### C05 – Academic Infrastructure Limitation
+The system shall operate using standard development tools and technologies available for academic use.
+
+### C06 – Database Storage
+The system shall store all persistent data in a relational database.
+
+### C07 – Basic Availability
+The system shall be available during normal usage conditions without requiring enterprise-level infrastructure.
+
+### C08 – Time Limitation
+The system shall be designed to be completed within the academic semester timeframe.
+
+---
 
 # 3. Video
 
