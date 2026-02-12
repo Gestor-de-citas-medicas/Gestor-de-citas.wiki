@@ -246,6 +246,66 @@ The Medical Appointment Manager system operates within the following constraints
 
 ## 2.1 Functional Requirements
 
+### FR01 – User Registration
+The system shall allow patients, doctors, and administrators to register accounts by providing validated required information and assigning an appropriate user role.
+
+### FR02 – Secure Login
+The system shall allow registered users to authenticate using valid credentials and shall deny access when credentials are invalid.
+
+### FR03 – Role-Based Access Control
+The system shall restrict system functions according to the permissions assigned to each user role.
+
+### FR04 – Doctor Search
+The system shall allow patients to search for doctors by specialty and availability.
+
+### FR05 – Real-Time Availability
+The system shall display doctor availability updated immediately after appointment modifications.
+
+### FR06 – Working Hours Definition
+The system shall allow doctors to define their working days and hours for appointment scheduling.
+
+### FR07 – Schedule Management
+The system shall allow doctors to open or block available time slots in their schedules.
+
+### FR08 – Appointment Scheduling
+The system shall allow patients to schedule medical appointments using available time slots and shall assign a unique identifier to each appointment.
+
+### FR09 – Conflict Prevention
+The system shall reject appointment booking requests when the selected time slot is already assigned.
+
+### FR10 – Past Booking Prevention
+The system shall prevent users from scheduling appointments earlier than the current system time.
+
+### FR11 – Time Zone Handling
+The system shall store appointment times in Coordinated Universal Time (UTC) and display them in the user’s local time zone.
+
+### FR12 – Appointment Confirmation
+The system shall require user confirmation before saving a newly created appointment.
+
+### FR13 – Appointment Cancellation and Rescheduling
+The system shall allow users to cancel or reschedule existing appointments and shall update appointment status and availability accordingly.
+
+### FR14 – Confirmation Notifications
+The system shall send confirmation notifications to patients and doctors after successful appointment scheduling.
+
+### FR15 – Appointment Status Display
+The system shall display the status of each appointment as confirmed, cancelled, or completed.
+
+### FR16 – Appointment Reminders
+The system shall send appointment reminders at a configured time before the scheduled appointment.
+
+### FR17 – Change Notifications
+The system shall notify affected users after an appointment is modified or cancelled.
+
+### FR18 – Update Personal Information
+The system shall allow users to update or delete their personal profile information.
+
+### FR19 – View Upcoming Appointments
+The system shall display a list of upcoming appointments ordered chronologically.
+
+### FR20 – Appointment History
+The system shall display past appointments separately from upcoming appointments.
+
 ## 2.2 Usability Requirements
 
 ## 2.3 Logical Database Requirements
