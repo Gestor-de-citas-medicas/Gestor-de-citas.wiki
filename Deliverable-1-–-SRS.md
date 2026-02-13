@@ -395,20 +395,26 @@ The system shall be designed to be completed within the academic semester timefr
 ---
 
 # 3. Video
-
+Link to the video: https://www.youtube.com/watch?v=rU8tXfLtqyg
 ---
 
 # 4. Project Management
 
 ## Week 1 Report
 
-### Samuel Echeverri-work report
+### Samuel Echeverri - work report
 **What did you do last week?:** Throughout last week, I worked on defining the user characteristics (1.3) and the limitations (1.4).
 
 **What are you going to do this week?:** We will continue with the development and creation of the planned functional requirements, taking into account the top 12 requirements identified in the prioritization activity.
 
 **Are there any obstacles in the way?:** The biggest obstacle so far has been agreeing on a time to meet. Even so, the teamwork flows quite well.
 
+### Santiago Lafont -  work report:
+**What did you do last week?:** Last week, i worked on the prioritization activity: i refined the user stories using the template provided and classified them. I made a rationale for each user story, and ranked the top 12 requirements.
+
+**What are you going to do this week?:** Focus on the rest of the user stories that were prioritized, in order to start building the project.
+
+**Are there any obstacles in the way?:** Our main issue was that we had some difficulty setting a time for a weekly meeting, but we sorted that out already.
 ---
 
 
