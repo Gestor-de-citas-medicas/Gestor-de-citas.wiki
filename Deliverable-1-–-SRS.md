@@ -240,6 +240,8 @@ The Medical Appointment Manager system operates within the following constraints
 
 - **Help Resources:** Context-sensitive help and user guides must be readily accessible throughout the application.
 
+---
+
 # 2. Specific Requirements
 
 ![WhatsApp Image 2026-02-08 at 5 59 44 PM](https://github.com/user-attachments/assets/407ab384-7361-41ca-9d82-d7657807f246)
@@ -305,6 +307,8 @@ The system shall display a list of upcoming appointments ordered chronologically
 
 ### FR20 – Appointment History
 The system shall display past appointments separately from upcoming appointments.
+
+---
 
 ## 2.2 Usability Requirements
 
@@ -404,5 +408,7 @@ The system shall be designed to be completed within the academic semester timefr
 **What are you going to do this week?:** We will continue with the development and creation of the planned functional requirements, taking into account the top 12 requirements identified in the prioritization activity.
 
 **Are there any obstacles in the way?:** The biggest obstacle so far has been agreeing on a time to meet. Even so, the teamwork flows quite well.
+
+---
 
 
