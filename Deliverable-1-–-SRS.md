@@ -414,6 +414,11 @@ Link to the video: https://www.youtube.com/watch?v=rU8tXfLtqyg
 
 **What are you going to do this week?:** Focus on the rest of the user stories that were prioritized, in order to start building the project.
 
+### Estefania Ramirez -  work report:
+**What did you do last week?:** I participated in defining the system requirements and contributed to structuring and organizing them. I was also responsible for creating and updating the project Wiki with the documented requirements and related sections.
+
+**What are you going to do this week?:** we are going to continue developing and refining the system requirements to ensure they are clear, complete, and well-structured.
+
 **Are there any obstacles in the way?:** Our main issue was that we had some difficulty setting a time for a weekly meeting, but we sorted that out already.
 ---
 
