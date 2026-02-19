@@ -1,5 +1,7 @@
 # Medical Appointment Manager (MAMP)
 
+Product Vision Board:https://eafit-my.sharepoint.com/:x:/g/personal/slafontd_eafit_edu_co/IQC4hcbhBD-gTYB_pcujZ3OHAV5HI4oNZZ5Q9etat8Ti8L4?e=NvIy8s
+
 # 1. Introduction
 
 This Software Requirements Specification (SRS) document describes the functional and non-functional requirements of the Medical Appointment Management Platform (MAMP). The purpose of this document is to define the system’s behavior, constraints, interfaces, and quality attributes in a clear, measurable, and verifiable manner.
