@@ -6,14 +6,15 @@
  
 ### 1.1 Deployment Diagram
  
-> Diagrama que ilustra la integración de los elementos del sistema: software, hardware y redes. Construido en draw.io, GenMyModel o similar, siguiendo la notación UML. Cada nodo debe detallar las tecnologías utilizadas (nombre y versión si aplica).
+
+<img width="1022" height="1388" alt="deployment_diagram drawio" src="https://github.com/user-attachments/assets/0632fce8-5f47-4bb1-9160-1fdc79f88f2d" />
 
  
 ---
  
 ### 1.2 Component Diagram
  
-> Diagrama que muestra los módulos de software y sus relaciones de dependencia, con descripción de cada módulo. Desarrollado en draw.io, GenMyModel o similar, siguiendo la notación UML.
+<img width="1341" height="597" alt="image" src="https://github.com/user-attachments/assets/599a7b42-c5b7-4419-bfbe-6ec40ded2cca" />
  
  
 ---
@@ -24,22 +25,21 @@
 
  
 ---
+
+## 1.4 
  
 ## 2. Mockups
  
+![mockup aduer](https://github.com/user-attachments/assets/d821376f-6b1c-4e20-9a31-6c0b1ec31f13)
+<img width="803" height="560" alt="mockup estefa" src="https://github.com/user-attachments/assets/955ab12f-f7b2-4d7d-bbee-994ed301ffc6" />
+<img width="671" height="542" alt="mockup estefa 2" src="https://github.com/user-attachments/assets/ede26588-cd3a-4a58-bb23-01b8e27d54fb" />
+<img width="710" height="571" alt="mockup estefa 3" src="https://github.com/user-attachments/assets/caf27bb4-664e-4a19-96ad-1c575abaa00a" />
+
 
 ---
- 
-## 3. Repository
- 
-> Repositorio en GitHub con commits de cada miembro del equipo. Cada commit debe tener comentarios descriptivos y claros.
-> - `requirements.txt` debe listar todas las librerías necesarias.
-> - `README.md` debe incluir instrucciones para ejecutar el programa, comandos necesarios y sus parámetros.
 
  
----
- 
-## 4. Video
+## 3. Video
  
 > - Todos los miembros deben aparecer en el video.
 > - Duración: **4:00 – 5:00 minutos**.
