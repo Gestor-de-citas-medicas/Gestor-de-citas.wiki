@@ -113,8 +113,6 @@
  
 ### 5.4 Requirements — Updated Status
  
-### 5.4 Requirements — Updated Status
- 
 | ID | Requirement | Status | Sprint | Responsible |
 |----|-------------|--------|--------|-------------|
 | RF-01 | User log in | Done | Sprint 1 | Adyuer |
