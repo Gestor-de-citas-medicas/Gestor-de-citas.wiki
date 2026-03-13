@@ -113,10 +113,27 @@
  
 ### 5.4 Requirements — Updated Status
  
-| ID | Requisito | Estado | Sprint | Responsable |
-|----|-----------|--------|--------|-------------|
-| RF-01 | | `Pending` / `In Progress` / `Done` | | |
-| RF-02 | | | | |
-| RF-03 | | | | |
-| RF-04 | | | | |
-| RF-05 | | | | |
+### 5.4 Requirements — Updated Status
+ 
+| ID | Requirement | Status | Sprint | Responsible |
+|----|-------------|--------|--------|-------------|
+| RF-01 | User log in | Done | Sprint 1 | Adyuer |
+| RF-02 | Secure user login | Done | Sprint 1 | Adyuer |
+| RF-03 | Allow patients to search for doctors | In Progress | Sprint 2 | Santiago |
+| RF-04 | Display doctors’ real-time availability | In Progress | Sprint 2 | Santiago |
+| RF-05 | Scheduling medical appointments | Done | Sprint 2 | Samuel |
+| RF-06 | Prevent scheduling conflicts | Done | Sprint 2 | Samuel |
+| RF-07 | Cancel and reschedule appointments | Pending | | |
+| RF-08 | Manage Schedules (Doctors) | Done | Sprint 2 | Estefania |
+| RF-09 | Appointment Confirmations | Pending || |
+| RF-10 | Appointment status | Pending |  | |
+| RF-11 | Appointment reminders | Pending | | |
+| RF-12 | Appointment Changes | Pending |  | |
+| RF-13 | Update data | Pending |  | |
+| RF-14 | View upcoming medical appointments | Pending |  | |
+| RF-15 | Correct booking | Pending |  | |
+| RF-16 | Time zone | Pending | | |
+| RF-17 | Roles | Done | Sprint 1 | Adyuer |
+| RF-18 | Doctors work hours | Done | Sprint 2 | Estefania |
+| RF-19 | Save appointment creations | Pending |  | |
+| RF-20 | Appointment history | Pending | | |
