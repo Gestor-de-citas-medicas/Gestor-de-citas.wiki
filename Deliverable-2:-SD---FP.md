@@ -112,11 +112,11 @@ Santiago Lafont Díaz
  
 | Question | Answer |
 |----------|--------|
-| What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good |
-| What should we start doing? (process improvements) | We should communicate every change or small progress we make so everyone is on the same page
+| What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good
 |
-| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load |
-|
+| What should we start doing? (process improvements) | We should communicate every change or small progress we make so everyone is on the same page|
+| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load|
+
 
 ---
 
