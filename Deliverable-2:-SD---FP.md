@@ -68,11 +68,6 @@
 
 - fourth Meeting: [video4](https://teams.microsoft.com/l/meetingrecap?driveId=b%21D9NrZ1tQj0mQdvhC4stVt0Doiu8w0_NMliDoK3Ev1eyqjy7Tir6eTZXVCFyndsQp&driveItemId=01UGSDWWH3II4TPUX6PBFYFRJET3H7MDPT&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fasrodriguo_eafit_edu_co%2FIQD7Qjk30v54S4LFJJ7P9g3zAc5b8Ous6qDvt90LC__tAug&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2Fpersonal%2Fasrodriguo_eafit_edu_co%2FDocuments%2FGrabaciones%2FGrabaci%C3%B3n+de+la+reuni%C3%B3n+de+Reuni%C3%B3n+Semanal+Proyecto+Integrador+1-20260309_171842.mp4%3Fweb%3D1&iCalUid=040000008200E00074C5B7101A82E00807EA030950EFAF6A94AADC010000000000000000100000005C793AE676793E4688FB1934693E9617&masterICalUid=040000008200E00074C5B7101A82E0080000000050EFAF6A94AADC010000000000000000100000005C793AE676793E4688FB1934693E9617&threadId=19%3Ameeting_OTFhZTVlNDYtZGY3ZS00NmMzLWFmMjgtZTI5YmVkMWY0YzMw%40thread.v2&organizerId=0e004212-61ba-4de4-9ce7-fd0e346313f9&tenantId=99f7b55e-9cbe-467b-8143-919782918afb&callId=26cd6d27-1381-48e3-94d3-278afafdcd3c&threadType=Meeting&meetingType=Recurring&subType=RecapSharingLink_RecapCore) `09/03/2026`
 
-> Cada semana, cada estudiante debe responder:
-> - ¿Qué hice la semana pasada?
-> - ¿Qué voy a hacer esta semana?
-> - ¿Hay algún obstáculo en el camino?
- 
 #### Week 1 — `16/02/2026`
 
 | Member | What did I do? | What will I do? | Obstacles? |
