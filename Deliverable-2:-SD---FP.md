@@ -21,9 +21,9 @@
  
 ### 1.3 Data Model
  
-> Modelo Relacional de Base de Datos (RDS). Diseñado en draw.io, GenMyModel o similar, siguiendo la notación gráfica de RDS.
+<img width="1134" height="707" alt="image" src="https://github.com/user-attachments/assets/4f23131b-d768-4a5d-9974-495a08bb0d07" />
 
- 
+
 ---
 
 ## 1.4 
