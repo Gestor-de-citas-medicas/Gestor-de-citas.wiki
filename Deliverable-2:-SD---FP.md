@@ -26,8 +26,12 @@
 
 ---
 
-## 1.4 
- 
+## 1.4 Implementation Diagram
+
+<img width="1227" height="853" alt="image" src="https://github.com/user-attachments/assets/2ec8f78a-5b2e-4176-bcd5-0c871d6ce560" />
+
+---
+
 ## 2. Mockups
  
 ![mockup aduer](https://github.com/user-attachments/assets/d821376f-6b1c-4e20-9a31-6c0b1ec31f13)
@@ -73,6 +77,7 @@
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the planning of how the requirements would function | Begin working on the code guided by the mockups and the proposed ideas | Lack of time |
+| Santiago Lafont Díaz | I did the mockup for my assigned requirements | Start designing the front-end for the view of my requirements  | This week i didn't have many obstacles |
 | [Name] | | | |
 | [Name] | | | |
 #### Week 2 — `23/02/2026`
@@ -80,6 +85,7 @@
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the code and followed the recommendations given in the meeting by the monitors | Finish the code and complete the mockup for the appointments | Time due to commitments outside the project |
+| [Name] | I started working on the back-end for my requirements | Take into account the suggestions that were proposed by the managers during our weekly meeting | Lack of time due to exams |
 | [Name] | | | |
 | [Name] | | | |
 
@@ -88,6 +94,7 @@
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | Continued working on the code, fixed errors, and implemented more recommendations that were given to us | Fully finish the code for requirements 5 and 6, and verify that they work and are consistent with the project | Time, it is midterm exam week |
+| Santiago Lafont Díaz | I did the diagram for the data model based on the explanation given in class | verify errors, commit changes | Still had some issues with time management but was able to put in more work |
 | [Name] | | | |
 | [Name] | | | |
 
@@ -96,6 +103,7 @@
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I finished the code; the mockups still need to be completed | Verify that everything works correctly when running the server | None, there was enough time and good management |
+| Santiago Lafont Díaz | Did minor adjustments to my code | Run tests and merge | Was able to manage time properly during this week |
 | [Name] | | | |
 | [Name] | | | |
 ---
@@ -112,6 +120,17 @@ Samuel Hernando Echeverri Castrillon
  
 ---
  
+Santiago Lafont Díaz
+ 
+| Question | Answer |
+|----------|--------|
+| What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good |
+| What should we start doing? (process improvements) | We should communicate every change or small progress we make so everyone is on the same page
+ |
+| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load |
+
+---
+
 ### 5.3 Class Assignments
  
 > Agregar aquí las tareas de clase desarrolladas durante el sprint.
@@ -126,8 +145,8 @@ Samuel Hernando Echeverri Castrillon
 |----|-------------|--------|--------|-------------|
 | RF-01 | User log in | Done | Sprint 1 | Adyuer |
 | RF-02 | Secure user login | Done | Sprint 1 | Adyuer |
-| RF-03 | Allow patients to search for doctors | In Progress | Sprint 2 | Santiago |
-| RF-04 | Display doctors’ real-time availability | In Progress | Sprint 2 | Santiago |
+| RF-03 | Allow patients to search for doctors | Done | Sprint 2 | Santiago |
+| RF-04 | Display doctors’ real-time availability | Done | Sprint 2 | Santiago |
 | RF-05 | Scheduling medical appointments | Done | Sprint 2 | Samuel |
 | RF-06 | Prevent scheduling conflicts | Done | Sprint 2 | Samuel |
 | RF-07 | Cancel and reschedule appointments | Pending | | |
