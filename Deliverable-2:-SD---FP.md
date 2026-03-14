@@ -112,9 +112,9 @@ Santiago Lafont Díaz
 
 | Question | Answer |
 |----------|--------|
-| What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good |
-| What should we start doing? (process improvements) |  We should communicate every change or small progress we make so everyone is on the same page |
-| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load |
+| What should we keep doing? (good practices) | Our strong work ethic has allowed us to develop this project successfully, even though our time management could be better. |
+| What should we start doing? (process improvements) | We should communicate every change or small progress we make so everyone stays on the same page. |
+| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Most of our time management issues come from the academic workload. |
  
 ---
  
@@ -122,10 +122,9 @@ Estefanía Ramírez
  
 | Question | Answer |
 |----------|--------|
-| What should we keep doing? (good practices) | We should continue working together as a team and maintaining the collaborative dynamic we have built, since it has allowed the project to keep functioning and moving forward consistently |
-| What should we start doing? (process improvements) | We should improve communication within the team, have a clearer understanding of what each person is responsible for, and define tasks more explicitly at the beginning of each week to avoid overlaps or misunderstandings |
-| What should we stop doing? (problems and bottlenecks) | For now, there are no major issues to stop doing. The work is flowing quite well and the team has been able to deliver on the planned requirements |
-
+| What should we keep doing? (good practices) | We should continue working together as a team and maintaining the collaborative dynamic we have built, since it has allowed the project to move forward consistently. |
+| What should we start doing? (process improvements) | We should improve communication within the team, clarify what each person is responsible for, and define tasks more explicitly at the beginning of each week to avoid overlaps or misunderstandings. |
+| What should we stop doing? (problems and bottlenecks) | For now, there are no major issues to stop. The work is flowing well and the team has been able to deliver the planned requirements. |
 
 ---
  
