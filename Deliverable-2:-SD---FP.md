@@ -73,33 +73,47 @@
 > - ¿Qué voy a hacer esta semana?
 > - ¿Hay algún obstáculo en el camino?
  
-#### Semana 1 — `DD/MM/YYYY`
- 
-| Miembro | ¿Qué hice? | ¿Qué haré? | ¿Obstáculos? |
-|---------|------------|------------|--------------|
-| [Nombre] | | | |
-| [Nombre] | | | |
-| [Nombre] | | | |
- 
-#### Semana 2 — `DD/MM/YYYY`
- 
-| Miembro | ¿Qué hice? | ¿Qué haré? | ¿Obstáculos? |
-|---------|------------|------------|--------------|
-| [Nombre] | | | |
-| [Nombre] | | | |
-| [Nombre] | | | |
- 
+#### Week 1 — `16/02/2026`
+
+| Member | What did I do? | What will I do? | Obstacles? |
+|--------|----------------|-----------------|------------|
+| Samuel Hernando Echeverri Castrillon | I started working on the planning of how the requirements would function | Begin working on the code guided by the mockups and the proposed ideas | Lack of time |
+| [Name] | | | |
+| [Name] | | | |
+#### Week 2 — `23/02/2026`
+
+| Member | What did I do? | What will I do? | Obstacles? |
+|--------|----------------|-----------------|------------|
+| Samuel Hernando Echeverri Castrillon | I started working on the code and followed the recommendations given in the meeting by the monitors | Finish the code and complete the mockup for the appointments | Time due to commitments outside the project |
+| [Name] | | | |
+| [Name] | | | |
+
+#### Week 3 — `02/03/2026`
+
+| Member | What did I do? | What will I do? | Obstacles? |
+|--------|----------------|-----------------|------------|
+| Samuel Hernando Echeverri Castrillon | Continued working on the code, fixed errors, and implemented more recommendations that were given to us | Fully finish the code for requirements 5 and 6, and verify that they work and are consistent with the project | Time, it is midterm exam week |
+| [Name] | | | |
+| [Name] | | | |
+
+#### Week 4 — `09/03/2026`
+
+| Member | What did I do? | What will I do? | Obstacles? |
+|--------|----------------|-----------------|------------|
+| Samuel Hernando Echeverri Castrillon | I finished the code; the mockups still need to be completed | Verify that everything works correctly when running the server | None, there was enough time and good management |
+| [Name] | | | |
+| [Name] | | | |
 ---
  
 ### 5.2 Sprint Retrospective
  
-> El equipo debe responder:
+Samuel Hernando Echeverri Castrillon
  
-| Pregunta | Respuesta |
-|----------|-----------|
-| ✅ **¿Qué debemos seguir haciendo?** (buenas prácticas) | |
-| 🚀 **¿Qué debemos empezar a hacer?** (mejoras al proceso) | |
-| 🛑 **¿Qué debemos dejar de hacer?** (problemas y cuellos de botella) | |
+| Question | Answer |
+|----------|--------|
+| What should we keep doing? (good practices) | We should continue working together so that the project keeps functioning well |
+| What should we start doing? (process improvements) | Be more communicative among ourselves and have a clearer understanding of what each person will do |
+| What should we stop doing? (problems and bottlenecks) | For now, nothing. The work is flowing quite well |
  
 ---
  
