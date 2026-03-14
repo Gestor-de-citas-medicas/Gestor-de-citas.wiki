@@ -65,7 +65,7 @@ https://youtu.be/YZsu9KsCFDI
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the planning of how the requirements would function | Begin working on the code guided by the mockups and the proposed ideas | Lack of time |
-| Santiago Lafont Díaz | I did the mockup for my assigned requirements | Start designing the front-end for the view of my requirements  | This week i didn't have many obstacles |
+| Santiago Lafont Díaz | I did the mockup for my assigned requirements, designed the view for search page | Start designing the front-end for the view of my requirements  | This week i didn't have many obstacles |
 | Estefanía Ramírez | Reviewed sprint requirements. Initial Django project setup (User, DoctorSchedule models). | Start implementing the doctor’s schedule model (Doctor Work Hours). | Coordinating with the team on the data model structure. |
 | [Name] | | | |
 #### Week 2 — `23/02/2026`
@@ -73,9 +73,9 @@ https://youtu.be/YZsu9KsCFDI
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the code and followed the recommendations given in the meeting by the monitors | Finish the code and complete the mockup for the appointments | Time due to commitments outside the project |
-| Santiago Lafont Díaz | I started working on the back-end for my requirements | Take into account the suggestions that were proposed by the managers during our weekly meeting | Lack of time due to exams |
+| Santiago Lafont Díaz | I started working on the back-end for doctor search via availability. Added JSON in order to load table from the search view | Take into account the suggestions that were proposed by the managers during our weekly meeting regarding search function | Lack of time due to exams |
 | Estefanía Ramírez | Implemented DoctorSchedule model with overlap validations and is_active field. Created ScheduleException model for blocks and extra availability | Develop views and forms for schedule management (Manage Schedules) | Defining the day of-week convention (0=Sunday vs 0=Monday) with the team |
-| [Name] | | | |
+| Adyuer Ojeda | | | |
 
 #### Week 3 — `02/03/2026`
 
@@ -93,7 +93,7 @@ https://youtu.be/YZsu9KsCFDI
 | Samuel Hernando Echeverri Castrillon | I finished the code; the mockups still need to be completed | Verify that everything works correctly when running the server | None, there was enough time and good management |
 | Santiago Lafont Díaz | Did minor adjustments to my code | Run tests and merge | Was able to manage time properly during this week |
 | Estefanía Ramírez |Designed and developed doctor calendar mockup (FullCalendar with MAMP theme). Implemented the modal for adding/editing availability from the dashboard | Finalize doctor_dashboard.html template connected to the backend API. Full flow testing. | Syncing DoctorProfile model with the registration flow handled by another teammate |
-| [Name] | | | |
+| Adyuer Ojeda | | | |
 ---
  
 ### 5.2 Sprint Retrospective
@@ -107,25 +107,26 @@ Samuel Hernando Echeverri Castrillon
 | What should we stop doing? (problems and bottlenecks) | For now, nothing. The work is flowing quite well |
  
 ---
- 
+
 Santiago Lafont Díaz
+
+| Question | Answer |
+|----------|--------|
+| What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good |
+| What should we start doing? (process improvements) |  We should communicate every change or small progress we make so everyone is on the same page |
+| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load |
+ 
+---
+ 
+Estefanía Ramírez
  
 | Question | Answer |
 |----------|--------|
-| What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good
-|
-| What should we start doing? (process improvements) | We should communicate every change or small progress we make so everyone is on the same page|
-| What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load|
+| What should we keep doing? (good practices) | We should continue working together as a team and maintaining the collaborative dynamic we have built, since it has allowed the project to keep functioning and moving forward consistently |
+| What should we start doing? (process improvements) | We should improve communication within the team, have a clearer understanding of what each person is responsible for, and define tasks more explicitly at the beginning of each week to avoid overlaps or misunderstandings |
+| What should we stop doing? (problems and bottlenecks) | For now, there are no major issues to stop doing. The work is flowing quite well and the team has been able to deliver on the planned requirements |
 
 
----
-
-### 5.3 Class Assignments
- 
-> Agregar aquí las tareas de clase desarrolladas durante el sprint.
- 
-<!-- Inserta aquí los entregables de clase -->
- 
 ---
  
 ### 5.4 Requirements — Updated Status
