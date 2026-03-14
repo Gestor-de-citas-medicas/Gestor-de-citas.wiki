@@ -66,7 +66,7 @@ https://youtu.be/YZsu9KsCFDI
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the planning of how the requirements would function | Begin working on the code guided by the mockups and the proposed ideas | Lack of time |
 | Santiago Lafont Díaz | I did the mockup for my assigned requirements | Start designing the front-end for the view of my requirements  | This week i didn't have many obstacles |
-| [Name] | Reviewed sprint requirements. Initial Django project setup (User, DoctorSchedule models). | Start implementing the doctor’s schedulemodel (Doctor Work Hours). | Coordinating with the team on thedata modelstructure. |
+| Estefanía Ramírez | Reviewed sprint requirements. Initial Django project setup (User, DoctorSchedule models). | Start implementing the doctor’s schedule model (Doctor Work Hours). | Coordinating with the team on the data model structure. |
 | [Name] | | | |
 #### Week 2 — `23/02/2026`
 
@@ -74,7 +74,7 @@ https://youtu.be/YZsu9KsCFDI
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the code and followed the recommendations given in the meeting by the monitors | Finish the code and complete the mockup for the appointments | Time due to commitments outside the project |
 | Santiago Lafont Díaz | I started working on the back-end for my requirements | Take into account the suggestions that were proposed by the managers during our weekly meeting | Lack of time due to exams |
-| [Name] | | | |
+| Estefanía Ramírez | Implemented DoctorSchedule model with overlap validations and is_active field. Created ScheduleException model for blocks and extra availability | Develop views and forms for schedule management (Manage Schedules) | Defining the day of-week convention (0=Sunday vs 0=Monday) with the team |
 | [Name] | | | |
 
 #### Week 3 — `02/03/2026`
@@ -83,7 +83,7 @@ https://youtu.be/YZsu9KsCFDI
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | Continued working on the code, fixed errors, and implemented more recommendations that were given to us | Fully finish the code for requirements 5 and 6, and verify that they work and are consistent with the project | Time, it is midterm exam week |
 | Santiago Lafont Díaz | I did the diagram for the data model based on the explanation given in class | verify errors, commit changes | Still had some issues with time management but was able to put in more work |
-| [Name] | | | |
+| Estefanía Ramírez | Developed views.py: views to create, edit and delete availability slots. Implemented calendar_events endpoint for FullCalendar | Integrate the calendar into doctor_dashboard.html and connect it to the backend | Handling CSRF token in POST requests from JavaScript |
 | [Name] | | | |
 
 #### Week 4 — `09/03/2026`
@@ -92,7 +92,7 @@ https://youtu.be/YZsu9KsCFDI
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I finished the code; the mockups still need to be completed | Verify that everything works correctly when running the server | None, there was enough time and good management |
 | Santiago Lafont Díaz | Did minor adjustments to my code | Run tests and merge | Was able to manage time properly during this week |
-| [Name] | | | |
+| Estefanía Ramírez |Designed and developed doctor calendar mockup (FullCalendar with MAMP theme). Implemented the modal for adding/editing availability from the dashboard | Finalize doctor_dashboard.html template connected to the backend API. Full flow testing. | Syncing DoctorProfile model with the registration flow handled by another teammate |
 | [Name] | | | |
 ---
  
@@ -114,8 +114,9 @@ Santiago Lafont Díaz
 |----------|--------|
 | What should we keep doing? (good practices) | Our work ethic has allowed us to develop this project successfully even if our time management isn't good |
 | What should we start doing? (process improvements) | We should communicate every change or small progress we make so everyone is on the same page
- |
+|
 | What should we stop doing? (problems and bottlenecks) | The project is going well for now. Our time management issues stem from academic load |
+|
 
 ---
 
