@@ -67,7 +67,7 @@ https://youtu.be/YZsu9KsCFDI
 | Samuel Hernando Echeverri Castrillon | I started working on the planning of how the requirements would function | Begin working on the code guided by the mockups and the proposed ideas | Lack of time |
 | Santiago Lafont Díaz | I did the mockup for my assigned requirements, designed the view for search page | Start designing the front-end for the view of my requirements  | This week i didn't have many obstacles |
 | Estefanía Ramírez | Reviewed sprint requirements. Initial Django project setup (User, DoctorSchedule models). | Start implementing the doctor’s schedule model (Doctor Work Hours). | Coordinating with the team on the data model structure. |
-| [Name] | | | |
+| Adyuer Ojeda | | | |
 #### Week 2 — `23/02/2026`
 
 | Member | What did I do? | What will I do? | Obstacles? |
@@ -84,7 +84,7 @@ https://youtu.be/YZsu9KsCFDI
 | Samuel Hernando Echeverri Castrillon | Continued working on the code, fixed errors, and implemented more recommendations that were given to us | Fully finish the code for requirements 5 and 6, and verify that they work and are consistent with the project | Time, it is midterm exam week |
 | Santiago Lafont Díaz | I did the diagram for the data model based on the explanation given in class | verify errors, commit changes | Still had some issues with time management but was able to put in more work |
 | Estefanía Ramírez | Developed views.py: views to create, edit and delete availability slots. Implemented calendar_events endpoint for FullCalendar | Integrate the calendar into doctor_dashboard.html and connect it to the backend | Handling CSRF token in POST requests from JavaScript |
-| [Name] | | | |
+| Adyuer Ojeda | | | |
 
 #### Week 4 — `09/03/2026`
 
