@@ -45,19 +45,7 @@
  
 ## 3. Video
  
-> - Todos los miembros deben aparecer en el video.
-> - Duración: **4:00 – 5:00 minutos**.
-> - Plataforma: YouTube o Vimeo (acceso público).
- 
-
- 
-### Estructura del video
- 
-| Segmento | Contenido | Duración |
-|----------|-----------|----------|
-| **Pitch** | Presentado por UN miembro: nombre del equipo, nombre del proyecto, problema, solución, estado actual y metas. | ~1:00 min |
-| **Requisitos** | Explicación (sin leer) de los requisitos abordados en esta entrega. | ~2:00 min |
-| **Evidencia** | Demostración del cumplimiento de los requisitos planificados para esta iteración. | ~2:00 min |
+https://youtu.be/YZsu9KsCFDI
  
 ---
  
@@ -78,14 +66,14 @@
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the planning of how the requirements would function | Begin working on the code guided by the mockups and the proposed ideas | Lack of time |
 | Santiago Lafont Díaz | I did the mockup for my assigned requirements | Start designing the front-end for the view of my requirements  | This week i didn't have many obstacles |
-| [Name] | | | |
+| [Name] | Reviewed sprint requirements. Initial Django project setup (User, DoctorSchedule models). | Start implementing the doctor’s schedulemodel (Doctor Work Hours). | Coordinating with the team on thedata modelstructure. |
 | [Name] | | | |
 #### Week 2 — `23/02/2026`
 
 | Member | What did I do? | What will I do? | Obstacles? |
 |--------|----------------|-----------------|------------|
 | Samuel Hernando Echeverri Castrillon | I started working on the code and followed the recommendations given in the meeting by the monitors | Finish the code and complete the mockup for the appointments | Time due to commitments outside the project |
-| [Name] | I started working on the back-end for my requirements | Take into account the suggestions that were proposed by the managers during our weekly meeting | Lack of time due to exams |
+| Santiago Lafont Díaz | I started working on the back-end for my requirements | Take into account the suggestions that were proposed by the managers during our weekly meeting | Lack of time due to exams |
 | [Name] | | | |
 | [Name] | | | |
 
