@@ -127,6 +127,14 @@ Estefanía Ramírez
 | What should we stop doing? (problems and bottlenecks) | For now, there are no major issues to stop. The work is flowing well and the team has been able to deliver the planned requirements. |
 
 ---
+
+Adyuer De Jesus Ojeda Badel
+ 
+| Question | Answer |
+|----------|--------|
+| What should we keep doing? (good practices) | We must continue working together as a team|
+| What should we start doing? (process improvements) | stay  communicative among ourselves and have a clearer understanding |
+| What should we stop doing? (problems and bottlenecks) | the work is well together |
  
 ### 5.4 Requirements — Updated Status
  
