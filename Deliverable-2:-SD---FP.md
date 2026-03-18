@@ -75,7 +75,7 @@ https://youtu.be/YZsu9KsCFDI
 | Samuel Hernando Echeverri Castrillon | I started working on the code and followed the recommendations given in the meeting by the monitors | Finish the code and complete the mockup for the appointments | Time due to commitments outside the project |
 | Santiago Lafont Díaz | I started working on the back-end for doctor search via availability. Added JSON in order to load table from the search view | Take into account the suggestions that were proposed by the managers during our weekly meeting regarding search function | Lack of time due to exams |
 | Estefanía Ramírez | Implemented DoctorSchedule model with overlap validations and is_active field. Created ScheduleException model for blocks and extra availability | Develop views and forms for schedule management (Manage Schedules) | Defining the day of-week convention (0=Sunday vs 0=Monday) with the team |
-| Adyuer Ojeda |make code of the user`s views | Test of security login| Ignorance of django|
+| Adyuer Ojeda |Make code of the user`s views | Test of security login| Ignorance of django|
 
 #### Week 3 — `02/03/2026`
 
@@ -84,7 +84,7 @@ https://youtu.be/YZsu9KsCFDI
 | Samuel Hernando Echeverri Castrillon | Continued working on the code, fixed errors, and implemented more recommendations that were given to us | Fully finish the code for requirements 5 and 6, and verify that they work and are consistent with the project | Time, it is midterm exam week |
 | Santiago Lafont Díaz | I did the diagram for the data model based on the explanation given in class | verify errors, commit changes | Still had some issues with time management but was able to put in more work |
 | Estefanía Ramírez | Developed views.py: views to create, edit and delete availability slots. Implemented calendar_events endpoint for FullCalendar | Integrate the calendar into doctor_dashboard.html and connect it to the backend | Handling CSRF token in POST requests from JavaScript |
-| Adyuer Ojeda |Test of security loging | Make the views:doctor login y paciente login| time coordination |
+| Adyuer Ojeda |Test of security loging | Make the views:doctor login y paciente login| Time coordination |
 
 #### Week 4 — `09/03/2026`
 
@@ -93,7 +93,7 @@ https://youtu.be/YZsu9KsCFDI
 | Samuel Hernando Echeverri Castrillon | I finished the code; the mockups still need to be completed | Verify that everything works correctly when running the server | None, there was enough time and good management |
 | Santiago Lafont Díaz | Did minor adjustments to my code | Run tests and merge | Was able to manage time properly during this week |
 | Estefanía Ramírez |Designed and developed doctor calendar mockup (FullCalendar with MAMP theme). Implemented the modal for adding/editing availability from the dashboard | Finalize doctor_dashboard.html template connected to the backend API. Full flow testing. | Syncing DoctorProfile model with the registration flow handled by another teammate |
-| Adyuer Ojeda | i made and test de doctor and pacient loging | Continued working in new  functionality| communication |
+| Adyuer Ojeda | I made and test de doctor and pacient loging | Continued working in new  functionality| Communication between modules|
 ---
  
 ### 5.2 Sprint Retrospective
