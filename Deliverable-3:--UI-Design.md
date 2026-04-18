@@ -19,7 +19,7 @@
 
 ### 1.3 Data Model
 
-> diagrama
+<img width="1134" height="707" alt="image" src="https://github.com/user-attachments/assets/72816109-38d8-4ec4-a5e1-b6a6d18d5f0a" />
 
 ---
 
@@ -113,9 +113,10 @@ The repository is active and the current implementation is available in the **`m
 
 ## 4. Video
 
+---
+
 ## 5. Proyect Management
 
----
 
 ## 5.1 Backlog
 
