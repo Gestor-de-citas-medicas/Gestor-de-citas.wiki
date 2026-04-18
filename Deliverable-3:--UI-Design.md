@@ -4,21 +4,20 @@ Deliverable 3:  UI Design
 
 ## 1. System Architecture
 
-### 1.1 Deployment Diagram
+#### 1.1 Deployment Diagram
 
 <img width="1022" height="1388" alt="image" src="https://github.com/user-attachments/assets/d28731ca-8eb5-4901-bc5c-3763b3117963" />
 
 ---
 
-### 1.2 Component Diagram
+#### 1.2 Component Diagram
+<img width="1380" height="630" alt="mamp_component_diagram_v2" src="https://github.com/user-attachments/assets/26e2f398-6126-4939-84a4-89a1d123300f" />
 
-> aca poner diagrama
->
 
 
 ---
 
-### 1.3 Data Model
+#### 1.3 Data Model
 
 > diagrama
 
