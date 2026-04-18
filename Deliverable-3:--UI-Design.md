@@ -138,5 +138,7 @@ The repository is active and the current implementation is available in the **`m
 
 ## 5.3 Sprint Retrospective
 
-
+- We should continue working with a modular structure (accounts, appointments, search) and testing features step by step. Using Git with clear commits is also a good practice to keep.
+- We should start validating changes before integrating them and show clearer error messages. Planning updates beforehand would also help avoid breaking existing features.
+- We should stop making large untested changes and avoid replacing working code with temporary fixes. We also need to stop fixing multiple issues at once without verifying each step.
 
