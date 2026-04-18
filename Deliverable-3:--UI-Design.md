@@ -113,6 +113,8 @@ The repository is active and the current implementation is available in the **`m
 
 ## 4. Video
 
+- https://www.youtube.com/watch?v=5zs_d4NxEXQ
+
 ---
 
 ## 5. Proyect Management
