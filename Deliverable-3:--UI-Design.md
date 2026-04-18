@@ -6,7 +6,7 @@ Deliverable 3:  UI Design
 
 ### 1.1 Deployment Diagram
 
-> aca poner diagrama
+<img width="1022" height="1388" alt="image" src="https://github.com/user-attachments/assets/d28731ca-8eb5-4901-bc5c-3763b3117963" />
 
 ---
 
