@@ -7,8 +7,6 @@ Deliverable 3:  UI Design
 ### 1.1 Deployment Diagram
 
 > aca poner diagrama
-> 
-> The diagram should illustrate all system nodes, technologies used (with versions), and the integration between software, hardware, and network layers. Use draw.io or GenMyModel following UML notation standards.
 
 ---
 
@@ -16,14 +14,13 @@ Deliverable 3:  UI Design
 
 > aca poner diagrama
 >
-> The diagram should depict all software modules, their responsibilities, and dependency relationships, including a general architectural overview. Use draw.io or GenMyModel following UML notation standards.
+
 
 ---
 
 ### 1.3 Data Model
 
 > diagrama
->
 
 ---
 
@@ -40,23 +37,37 @@ The system's visual identity is built around a clean, clinical aesthetic. The pr
 🏥  MAMP
      Medical Appointment Platform
 ```
+### 2.2 Main interfaces
+## Login
+
+
+## Appointments
+
+
+## Edit profile
+
+
+## Calendar (Doctor)
+
+
+## Appointments (Doctor)
 
 ---
 
-### 2.2 Slogan
+### 2.3 Slogan
 
 > *"None at the moment"*
 
 ---
 
-### 2.3 Color Palette
+### 2.4 Color Palette
 
 The color palette is defined as CSS custom properties in `templates/base.html` and applied consistently across every view, component, and email template in the system.
 
 
 ---
 
-### 2.4 Typography
+### 2.5 Typography
 
 | Role | Font Family | Weights Used |
 |---|---|---|
@@ -66,7 +77,7 @@ The color palette is defined as CSS custom properties in `templates/base.html` a
 
 ---
 
-### 2.5 Appointment Status Badge Colors
+### 2.6 Appointment Status Badge Colors
 
 | Status | Color | Hex | Meaning |
 |---|---|---|---|
@@ -85,11 +96,6 @@ The repository is active and the current implementation is available in the **`m
 
 ## 4. Video
 
-## 5. Requirements Tracking
-
-
-
-
-
+## 5. Proyect Management
 
 
