@@ -96,7 +96,7 @@ The color palette is defined as CSS custom properties in `templates/base.html` a
 
 ### 2.6 Appointment Status Badge Colors
 
-| Status | Color | Hex | Meaning |
+| Status | Color | Hex | Meaning | 
 |---|---|---|---|
 | **Pending** | Amber | `#eab308` | Awaiting doctor confirmation |
 | **Confirmed** | Medical Blue | `#0284C7` | Confirmed by the doctor |
