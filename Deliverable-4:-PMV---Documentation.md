@@ -56,9 +56,6 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
  
 ### 2.2 Implementation View
  
-> *(Insert UML Component Diagram here)*
->
-> El diagrama de componentes debe representar los módulos de software y sus relaciones de dependencia. Debe representar **todos los requerimientos funcionales desarrollados** y respetar las reglas de notación gráfica de UML.
  
 ---
  
