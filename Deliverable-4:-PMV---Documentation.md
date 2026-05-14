@@ -66,7 +66,19 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
  
 ---
 
-## 3. Usability analysis
+## 3. Usability Analysis
+
+Usability analysis performed with three users interacting with the solution.
+
+**User 1:** María Fernanda Ríos, 34 years old, patient. Moderate digital skills.  
+**User 2:** Dr. Andrés Molina, 45 years old, general practitioner. Familiar with medical software, limited time during the workday.  
+**User 3:** Camila Torres, 22 years old, university student and occasional patient. High digital proficiency, expects fast and intuitive interfaces.
+
+| **Comment / Observation** | **Possible Improvement Action** | **Improvement Implemented (Yes / No)** |
+|---|---|---|
+| María Fernanda found the doctor search by specialty very intuitive and was able to book her first appointment in under two minutes without any assistance. She also appreciated receiving an email confirmation immediately after scheduling, which gave her confidence that the appointment was correctly registered. | Keep the streamlined search-and-book flow as the primary entry point for patients and maintain automatic confirmation notifications active by default. | Yes — the booking flow and automatic email confirmation were preserved and deployed in the final version. |
+| Dr. Andrés highlighted that configuring his working hours and blocking specific slots saved him significant administrative time compared to his previous manual process. He also noted that real-time availability updates were accurate, preventing the double-booking issues he had experienced before. | Retain the schedule management panel in a prominent location within the doctor's dashboard and continue enforcing real-time slot locking at the transaction level. | Yes — the schedule management view is accessible from the main navigation and transaction-level locking is implemented and validated in the backend. |
+| Camila found the appointment history section very useful for reviewing past visits and appreciated the clear separation between upcoming and past appointments. She also noted that the cancellation process was straightforward and that she was notified immediately after cancelling, confirming the change had been applied. | Keep the two-tab structure (upcoming / history) as the default layout and ensure cancellation notifications remain fast, combining an in-app status update with an email notification. | Yes — the dual-tab layout and combined cancellation notification (in-app + email) were finalized and deployed in the last sprint. |
 
 ---
 
