@@ -62,9 +62,7 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
  
 ### 2.3 Data Model
  
-> *(Insert Relational Data Model / ER Diagram here)*
->
-> Modelo de datos del software. Se recomienda un modelo relacional estandarizado.
+<img width="1134" height="707" alt="image" src="https://github.com/user-attachments/assets/71575507-659a-4b5f-9116-cf911298ff36" />
  
 ---
 
