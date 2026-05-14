@@ -81,6 +81,23 @@ The repository is active and the current implementation is available in the **`m
 
 ---
 
-## 6. 
+## 6. Project Management
+
+### 6.1 Backlog
+
+
+---
+
+### 6.2 Weekly meetings
+
+---
+
+### 6.3 Retrospective
+
+---
+
+## 7. Sprint Review
+
+
 
 
