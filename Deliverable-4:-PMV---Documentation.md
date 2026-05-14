@@ -37,6 +37,40 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
 
 
 ## 2. System design
+### 2.1 Deployment View
+ 
+> *(Insert UML Deployment Diagram here)*
+>
+> El diagrama debe ilustrar cómo los distintos elementos del sistema (producto físico, software, hardware, redes) se integran para proveer la funcionalidad requerida. Debe incluir las tecnologías utilizadas con sus nombres y versiones. El diagrama debe respetar las reglas de notación gráfica de UML.
+ 
+**Technologies used:**
+ 
+| Layer | Technology | Version |
+|-------|-----------|---------|
+| Frontend | *(e.g. React)* | *(e.g. 18.x)* |
+| Backend | *(e.g. Node.js / Django)* | *(e.g. 20.x)* |
+| Database | *(e.g. PostgreSQL)* | *(e.g. 15.x)* |
+| Hosting | *(e.g. AWS / Railway)* | — |
+| Email Service | SMTP | — |
+| Auth | *(e.g. JWT / OAuth2)* | — |
+ 
+---
+ 
+### 2.2 Implementation View
+ 
+> *(Insert UML Component Diagram here)*
+>
+> El diagrama de componentes debe representar los módulos de software y sus relaciones de dependencia. Debe representar **todos los requerimientos funcionales desarrollados** y respetar las reglas de notación gráfica de UML.
+ 
+---
+ 
+### 2.3 Data Model
+ 
+> *(Insert Relational Data Model / ER Diagram here)*
+>
+> Modelo de datos del software. Se recomienda un modelo relacional estandarizado.
+ 
+---
 
 ## 3. Usability analysis
 
