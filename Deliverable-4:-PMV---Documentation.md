@@ -43,14 +43,27 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
  
 **Technologies used:**
  
-| Layer | Technology | Version |
-|-------|-----------|---------|
-| Frontend | *(e.g. React)* | *(e.g. 18.x)* |
-| Backend | *(e.g. Node.js / Django)* | *(e.g. 20.x)* |
-| Database | *(e.g. PostgreSQL)* | *(e.g. 15.x)* |
-| Hosting | *(e.g. AWS / Railway)* | — |
-| Email Service | SMTP | — |
-| Auth | *(e.g. JWT / OAuth2)* | — |
+| **Layer** | **Technology** | **Version** |
+|-----------|---------------|-------------|
+| Server Infrastructure | GCP Server (Google Cloud Platform) | — |
+| Operating System | Linux | — |
+| Package Manager | pip | — |
+| Version Control | git | — |
+| Backend Framework | Django | 6 |
+| Programming Language | Python | — |
+| Database | SQLite3 | — |
+| Image Processing | Pillow | — |
+| AI SDK | Gemini (SDK/API) | — |
+| Data Visualization | matplotlib | — |
+| Frontend | HTML5 | 5 |
+| Frontend Styling | CSS3 | 3 |
+| Frontend API | Node.js (API) | — |
+| CSS Framework | Bootstrap | — |
+| API Architecture | REST API (Django Endpoints) | — |
+| Email Service | Gmail SMTP | — |
+| AI Service | Gemini Server | — |
+| Client | Browser on Windows / macOS | — |
+| Communication Protocol | HTTPS | TLS |
  
 ---
  
