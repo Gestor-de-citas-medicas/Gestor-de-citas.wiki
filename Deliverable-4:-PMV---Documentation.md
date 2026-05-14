@@ -68,4 +68,19 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
 
 ## 3. Usability analysis
 
+---
+
+## 4. Current Status
+
+The repository is active and the current implementation is available in the **`master`** branch. All features described in this wiki are already implemented and functional within the codebase. Refer to the repository directly for the latest source code, commit history, and `README.md` setup instructions.
+
+---
+
+## 5. Video
+
+
+---
+
+## 6. 
+
 
