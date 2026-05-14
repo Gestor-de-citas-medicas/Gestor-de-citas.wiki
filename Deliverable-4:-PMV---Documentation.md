@@ -39,9 +39,7 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
 ## 2. System design
 ### 2.1 Deployment View
  
-> *(Insert UML Deployment Diagram here)*
->
-> El diagrama debe ilustrar cómo los distintos elementos del sistema (producto físico, software, hardware, redes) se integran para proveer la funcionalidad requerida. Debe incluir las tecnologías utilizadas con sus nombres y versiones. El diagrama debe respetar las reglas de notación gráfica de UML.
+<img width="1022" height="1388" alt="image" src="https://github.com/user-attachments/assets/985a297f-38e1-4554-aa71-02c1abe4b046" />
  
 **Technologies used:**
  
