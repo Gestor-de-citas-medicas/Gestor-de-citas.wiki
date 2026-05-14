@@ -1,4 +1,4 @@
-### 1 Project Requirements 
+## 1. Project Requirements 
  
 | ID | Requirement | Status | Sprint | Responsible |
 |----|-------------|--------|--------|-------------|
@@ -26,7 +26,7 @@
 
 We also added 4 new backlog items related to features, bugs, and tasks focused on fixes and improvements to be implemented within the application.
 
-## New Backlog Items
+### New Backlog Items
 
 | ID | Type | Title | Status |
 |----|------|-------------------------------|---------|
@@ -34,3 +34,10 @@ We also added 4 new backlog items related to features, bugs, and tasks focused o
 | #23 | Task | Correct availability search and booking flow | Backlog |
 | #24 | Bug | Center schedule manager form | Backlog |
 | #25 | Feature | Doctor can decline appointments | Backlog |
+
+
+## 2. System design
+
+## 3. Usability analysis
+
+
