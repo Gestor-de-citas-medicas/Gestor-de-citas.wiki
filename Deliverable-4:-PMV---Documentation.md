@@ -110,18 +110,22 @@ The repository is active and the current implementation is available in the **`m
 
 ### 6.1 Backlog
 
+https://github.com/orgs/Gestor-de-citas-medicas/projects/2
 
 ---
 
 ### 6.2 Weekly meetings
 
+Our project managers weren't able to schedule meetings during this sprint due to academic load. We communicated in a group chat via whatsapp. There we let them know what we had done each week, also the difficulties we had during the development of the project and set goals for every week.
+Here is a summary of what was discussed in the chat each week: https://drive.google.com/drive/folders/1mkQ-Plb6ycJiYeJgVzTSqpfzfikg_jfh?usp=sharing
 ---
 
 ### 6.3 Retrospective
 
+Our team was able to fulfill our assigned tasks, and we had both good communication and quick response during the past few weeks. We were able to solve most of the issues we had during the final sprint. There are still some problems in the platform, like the chatbot not being able to process data all the time, but that's mainly due to it being a free model. There is room for improvement and scalability, like implementing real authentication for doctor's registration and medical history, also there are some minor bugs that we couldn't solve due to time constraints, but these didn't affect the system's functionality. Overall there was good performance and everyone did their part accordingly. 
 ---
 
-## 7. Sprint Review
+
 
 
 
